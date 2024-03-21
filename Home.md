@@ -37,7 +37,7 @@ Next, use the adhesive in the SparkFun Kit to attach the motors to the bottom ed
 
 Do not connect the battery pack to the RedBoard, but connect the RedBoard to the computer running Arduino IDE. Use the following code to make the robot move front, back, right, and left at various input speeds.
 
-```c++
+ 
 //the right motor will be controlled by the motor A pins on the motor driver
 const int AIN1 = 13;           //control pin 1 on the motor driver for the right motor
 const int AIN2 = 12;            //control pin 2 on the motor driver for the right motor
